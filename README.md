@@ -1,9 +1,5 @@
 # LeetCode Solutions
 
-My LeetCode solutions in Python, grouped by topic and difficulty. Each file has the problem link, difficulty, approach and complexity at the top.
-
-**Solved: 12**
-
 ## Linked List (12)
 
 Easy 8 · Medium 4
