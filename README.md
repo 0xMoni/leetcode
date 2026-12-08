@@ -19,10 +19,11 @@ Easy 8 · Medium 4
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | [Python](linked-list/medium/0143-reorder-list.py) |
 | 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | [Python](linked-list/medium/0237-delete-node-in-a-linked-list.py) |
 
-## Stack (1)
+## Stack (2)
 
-Easy 1
+Easy 2
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | [Python](stack/easy/0225-implement-stack-using-queues.py) |
+| 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | [Python](stack/easy/0232-implement-queue-using-stacks.py) |
