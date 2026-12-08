@@ -27,4 +27,4 @@ Easy 2 · Medium 1
 |---|---------|------------|----------|
 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | [Python](stack/easy/0225-implement-stack-using-queues.py) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | [Python](stack/easy/0232-implement-queue-using-stacks.py) |
-| 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [Python](stack/medium/0155-min-stack.py) |
+| 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [Python](stack/medium/0155-min-stack.py) · [Space optimized](stack/medium/0155-min-stack-space-optimized.py) |
