@@ -19,9 +19,9 @@ Easy 8 · Medium 4
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | [Python](linked-list/medium/0143-reorder-list.py) |
 | 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | [Python](linked-list/medium/0237-delete-node-in-a-linked-list.py) |
 
-## Stack (7)
+## Stack (8)
 
-Easy 3 · Medium 2 · Practice 2
+Easy 3 · Medium 3 · Practice 2
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -30,5 +30,6 @@ Easy 3 · Medium 2 · Practice 2
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | [Python](stack/easy/0844-backspace-string-compare.py) |
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | [Python](stack/medium/0150-evaluate-reverse-polish-notation.py) |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [Python](stack/medium/0155-min-stack.py) · [Space optimized](stack/medium/0155-min-stack-space-optimized.py) |
+| 2390 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | Medium | [Python](stack/medium/2390-removing-stars-from-a-string.py) |
 | — | Evaluate Prefix Expression | Practice | [Python](stack/practice/evaluate-prefix-expression.py) |
 | — | Infix to Postfix | Practice | [Python](stack/practice/infix-to-postfix.py) |
