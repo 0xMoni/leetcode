@@ -19,6 +19,14 @@ Easy 8 · Medium 4
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | [Python](linked-list/medium/0143-reorder-list.py) |
 | 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | [Python](linked-list/medium/0237-delete-node-in-a-linked-list.py) |
 
+## Queue (1)
+
+Easy 1
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy | [Python](queue/easy/2073-time-needed-to-buy-tickets.py) |
+
 ## Stack (9)
 
 Easy 4 · Medium 3 · Practice 2
